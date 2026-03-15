@@ -1,7 +1,7 @@
 # Game Guide AI
 # Game Guide AI – Chrome Extension 🎮
 
-Game Guide AI is a Chrome extension designed to help gamers quickly find guides, tips, and walkthroughs while playing their favorite games. Instead of opening dozens of tabs searching for help, this extension provides fast access to useful game information directly from your browser.
+Game Guide AI is a Chrome extension designed to help gamers quickly find guides, tips, and walkthroughs while playing their favorite games. Instead of opening dozens of tabs searching for help, this extension provides fast access to useful game information directly from your browser. This extension is also open source, so other people can edit the file(s) as they please!
 
 ## Features
 
